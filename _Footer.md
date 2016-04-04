@@ -1,0 +1,1 @@
+Idź do [Dokumentacji kodu](Docs)
