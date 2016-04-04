@@ -9,5 +9,6 @@ Klasa FeatureRating reprezentuje pojedyńczą zczytaną opinie, odwzorowanie jej
 
 (Mam nadzieję, że obrazek widać, jak nie to patrz [https://github.com/jacek6/sas2015/blob/master/students_project/scraping/descrition.png](https://github.com/jacek6/sas2015/blob/master/students_project/scraping/descrition.png) )
 
-[src code FeatureRating](https://github.com/jacek6/sas2015/blob/master/students_project/scraping/dataRepresentation.py)
-[Test odpalający klasę FeatureRating](https://github.com/jacek6/sas2015/blob/master/students_project/scraping/scrapingTest.py)
+Przydatne odnośniki:
+* [Kod żródłowy FeatureRating](https://github.com/jacek6/sas2015/blob/master/students_project/scraping/dataRepresentation.py)
+* [Test odpalający klasę FeatureRating](https://github.com/jacek6/sas2015/blob/master/students_project/scraping/scrapingTest.py)
