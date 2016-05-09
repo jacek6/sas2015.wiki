@@ -1,7 +1,11 @@
 # Wyswietlic pod wykresami Accuracy, F1-measure, Predicted. Uśrednic wyniki. - Ola
 # Sczytać dane ze strony http://www.phonearena.com/phones/. Najlepiej, jakby iterowało po wszystkich telefonach z opiniami. Zapisac do pliku w formacie zdanie-ocena. Oceny mozna troche poroznic, bo wszyscy daja 7 na 10 w górę ;d - Jacek, może Ola
 **JACEK:** zacząłem to, już jest zczytywanie pojedyńczych opini, patrz folder [[scraping|https://github.com/jacek6/sas2015/tree/master/students_project/scraping]] lub [[strona na wiki opisująca scraping|Docs---Scraping]].
-# Wykorzystac biblioteke spaCy.
 # Usunac rzadko uzywane slowa.
 # Jak juz danych bedzie duzo i wszystko bedzie dzialac, to mozna wykorzystac singular value decomposition - kompresja.
 # Potem ewentualnie pca i inne klasyfikatory, np.naive bayes.
+# Wykorzystac biblioteke spaCy.
+# Wywietlic liczbe pozytywnych, negatywnych i neutralnych komentarzy do kazdego elementu danego telefonu.
+# Zmiany opinii w czasie.- testy statystyczne
+# Wiecej slow kluczowych.
+# Dzialanie w zaleznosci od wielkosci zbioru uczacego.
