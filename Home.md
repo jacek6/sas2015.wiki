@@ -9,4 +9,3 @@ Projekt implementowany jest w pythonie 2.7.
 
 * [Co jest do zrobienia & co jest robione](Co-mamy-do-zrobienia)
 * [Dokumentacja kodu](Docs)
-* [Podsumowanie](Podsumowanie)
